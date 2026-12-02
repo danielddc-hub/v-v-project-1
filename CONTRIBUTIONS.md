@@ -10,10 +10,10 @@
 > them agree. A file written the night of M4 will not survive that check, and
 > the way it fails is by being vague.
 
-**Members:** <name (NID) · name (NID) · …>
-**Repo:** <URL>
+**Members:** <Dylan Hilaire (NID) · Daniel Delgado (da395235) · Colby Toner (NID)>
+**Repo:** <https://github.com/danielddc-hub/v-v-project-1/tree/main>
 **Track:** RV32I core / AXI-Lite subsystem / secure_gate
-**Last updated:** <date> · **through milestone:** M__
+**Last updated:** <11/14/2026> · **through milestone:** M__
 
 ---
 
